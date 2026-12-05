@@ -20,3 +20,5 @@ Chords come from simple chroma template matching, so treat them as a rough guide
 ## Included
 - `output/analysis.json` — result for the analysed track
 - `lyrics/aavani_tamil.md` — original Tamil lyrics in the same mood and structure
+## Next steps
+- Add MIDI backing track generator
